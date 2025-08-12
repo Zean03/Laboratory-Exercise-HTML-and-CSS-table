@@ -1,0 +1,21 @@
+p{
+    text-align: center;
+    font-size: 50px;
+}
+
+img{
+    margin: 0 auto;
+    display: block;
+}
+
+table{
+    border-collapse: collapse;
+    padding: 10px;
+}
+td, th{
+    border: 1px solid black;
+}
+
+th{
+    background-color: lightblue;
+}
